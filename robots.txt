@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://syarifmaulana.vercel.app/sitemap.xml

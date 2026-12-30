@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syarif Maulana — Porto, Links &amp; Blog</title>
+  <meta name="description" content="Portofolio, kumpulan tautan, dan catatan personal Syarif Maulana." />
+  <meta property="og:title" content="Syarif Maulana" />
+  <meta property="og:description" content="Portofolio, kumpulan tautan, dan catatan personal Syarif Maulana." />
+  <meta property="og:url" content="https://syarifmaulana.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://syarifmaulana.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="home">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="Beranda">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="nav-brand">syarifmaulana</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="#work">Karya</a>
+        <a href="/blog">Blog</a>
+        <a href="/links">Links</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="pulse" aria-hidden="true"></span>
+        <span id="hero-status">Terbuka untuk kolaborasi</span>
+      </div>
+
+      <h1 class="hero-title" id="hero-title">Syarif Maulana</h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Ruang personal untuk portofolio, kumpulan tautan, dan tulisan singkat.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">Lihat Karya</a>
+        <a href="/blog" class="btn btn-secondary">Baca Blog</a>
+        <a href="/links" class="btn btn-secondary">Halaman Links</a>
+        <button type="button" class="btn btn-ghost" id="copy-email-hero">
+          <span class="mono" id="hero-email-label">halo@contoh.com</span>
+        </button>
+      </div>
+
+      <div class="hero-meta" id="hero-meta"></div>
+    </section>
+
+    <section class="section container" id="work">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 / Porto</p>
+          <h2>Karya &amp; Eksperimen</h2>
+        </div>
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter kategori karya"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <section class="section container" id="latest-blog">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 / Blog</p>
+          <h2>Tulisan Terbaru</h2>
+        </div>
+        <a href="/blog" class="btn btn-ghost">Semua tulisan &rarr;</a>
+      </div>
+
+      <div class="notes-list" id="home-posts-list"></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 / Profil</p>
+          <h2>Tentang &amp; Fokus</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-bio">
+          <p id="about-paragraph-1"></p>
+          <p id="about-paragraph-2"></p>
+          <div class="tag-list" id="skills-list"></div>
+        </div>
+
+        <div class="card timeline-card">
+          <h3 class="card-subtitle">Jejak Singkat</h3>
+          <ol class="timeline" id="timeline-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">04 / Kontak</p>
+          <h2>Hubungi Saya</h2>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card contact-info">
+          <p class="contact-lead">
+            Punya ide kolaborasi, pertanyaan teknis, atau sekadar ingin menyapa? Kirim pesan langsung atau buka halaman tautan cepat.
+          </p>
+          <div class="contact-direct">
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">Salin Email</button>
+            <a href="/links" class="btn btn-ghost">Buka /links &rarr;</a>
+          </div>
+          <ul class="social-list" id="social-list"></ul>
+        </div>
+
+        <form class="card contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="sender-name">Nama</label>
+            <input id="sender-name" name="name" type="text" maxlength="100" required placeholder="Nama lengkap" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="sender-email">Email</label>
+            <input id="sender-email" name="email" type="email" maxlength="160" required placeholder="nama@email.com" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="sender-message">Pesan</label>
+            <textarea id="sender-message" name="message" rows="4" maxlength="2000" required placeholder="Ceritakan singkat kebutuhan atau pesan kamu..."></textarea>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website-hp">Jangan diisi</label>
+            <input id="website-hp" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary" id="submit-btn">Kirim Pesan</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> <span id="footer-name">Syarif Maulana</span>. Zero-build static hub.</p>
+    <div class="footer-nav">
+      <a href="/blog" class="mono">Blog</a>
+      <a href="/links" class="mono">Links</a>
+      <a href="#top" class="mono">Ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
